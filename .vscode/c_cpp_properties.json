@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "MinGW_64",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:\\mingw64\\**",
+                "C:\\Users\\joner\\Downloads\\SDL3-3.2.2\\include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:\\mingw64\\bin\\gcc.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

@@ -1,3 +1,4 @@
+// https://github.com/rianjoner1-dot/trabalho-lab2-rianjoner
 #include <SDL3/SDL.h>
 #include <stdbool.h>
 #include <stdio.h>
